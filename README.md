@@ -19,3 +19,22 @@ All content in this repository is intended strictly for educational purposes, au
 
 ## Contact
 Feel free to reach out or connect via [GitHub](https://github.com/jithin-703).
+
+## Tools
+
+### `pwcheck`
+A zero-dependency Python CLI for generating strong passwords/passphrases, estimating entropy, and checking passwords against the Have I Been Pwned (HIBP) API using **k-anonymity**.
+
+```bash
+# Generate a 20-character password
+python3 pwcheck.py generate -l 20
+
+# Generate a 5-word passphrase
+python3 pwcheck.py generate --passphrase -w 5
+
+# Check password strength (hidden input)
+python3 pwcheck.py strength
+
+# Check if a password appears in known breaches
+python3 pwcheck.py breach
+```
