@@ -38,3 +38,19 @@ python3 pwcheck.py strength
 # Check if a password appears in known breaches
 python3 pwcheck.py breach
 ```
+
+
+### `ssh_log_audit`
+Parses SSH/auth logs to surface failed password attempts, top targeted usernames, and brute-force source IPs (supports stdin or file input, plus `--json`).
+
+```bash
+python3 ssh_log_audit.py /var/log/auth.log --threshold 5
+```
+
+### `cidr_scope`
+Inspects CIDR subnets and checks whether a target IP sits inside authorized lab or engagement ranges.
+
+```bash
+python3 cidr_scope.py info 10.10.0.0/24
+python3 cidr_scope.py check 10.10.0.42 10.10.0.0/24 192.168.1.0/24
+```
