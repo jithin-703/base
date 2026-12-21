@@ -1,4 +1,4 @@
-# Contributing to `base`
+# Contributing to `cyber-cli-base`
 
 Contributions are welcome! Here is how to jump in:
 
