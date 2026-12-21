@@ -1,4 +1,4 @@
-# base
+# cyber-cli-base
 
 A central hub for cybersecurity scripts, labs, research notes, and open-source tools focused on strengthening defensive security and contributing to public safety.
 
