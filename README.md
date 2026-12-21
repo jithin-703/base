@@ -47,6 +47,22 @@ Parses SSH/auth logs to surface failed password attempts, top targeted usernames
 python3 ssh_log_audit.py /var/log/auth.log --threshold 5
 ```
 
+
+### `file_hash`
+Computes SHA-256, SHA-512, SHA-1, or MD5 checksums for files and optionally verifies them against an expected digest.
+
+```bash
+python3 file_hash.py image.iso --algo sha256
+python3 file_hash.py image.iso --expect <expected_hex_digest>
+```
+
+### `http_headers_audit`
+Checks a target URL for essential HTTP security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy).
+
+```bash
+python3 http_headers_audit.py [https://example.com](https://example.com)
+```
+
 ### `cidr_scope`
 Inspects CIDR subnets and checks whether a target IP sits inside authorized lab or engagement ranges.
 
